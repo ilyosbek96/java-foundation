@@ -1,4 +1,3 @@
-
 public class Operators {
     public static void main(String[] args) {
         /**
@@ -51,6 +50,7 @@ public class Operators {
         // Comparison Operators: >, <, >=, <=, ==, !=,
         int g = 10;
         int x = 15;
+
         System.out.println("g < x: " + (g < x)); // kichikmi
         System.out.println("g > x: " + (g > x)); // kattami
         System.out.println("g >= x: " + (g >= x)); // katta yoki tengmi
@@ -62,6 +62,7 @@ public class Operators {
         // Logical Operators: &&:, ||, !
         boolean condition1 = true;
         boolean condition2 = false;
+
         System.out.println("condition1 && condition2: " + (condition1 && condition2)); // va degani (xamma shartlar
                                                                                        // togri kelsa true aksxolda
                                                                                        // false)
