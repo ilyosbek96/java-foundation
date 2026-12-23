@@ -3,6 +3,8 @@ import java.util.Arrays;
 public class MainArray {
     public static void main(String[] args) {
         /**
+         * array(birxil turdagi birnechta malumotlarni tartiblik saqlash uchun
+         * ishlatilinadi)
          * Arrays: Object
          * state: length
          * methods:
